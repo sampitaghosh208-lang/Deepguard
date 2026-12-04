@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepGuard | Video Deepfake Analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/video-deepfake.css"></head>
+<body><div class="layout">
+<aside class="sidebar"><div class="brand"><div class="logo">D</div><div><b>DEEPGUARD</b><small>AI VIDEO FORENSICS</small></div></div>
+<p class="side-label">WORKSPACE</p><a href="/">← Main dashboard</a><a class="active" href="/video-deepfake">◈ Video deepfake analysis</a>
+<div class="side-foot">● Analysis service ready</div></aside>
+<main><header><div><small>FORENSIC WORKSPACE / MODULE 02</small><h1>Video Deepfake Detection</h1><p>Inspect visual consistency, face tracking and suspicious moments.</p></div><span class="online">● SYSTEM ONLINE</span></header>
+<section class="hero"><div><b class="cyan">◈ VIDEO INTELLIGENCE</b><h2>Look closer.<br><em>Find the signals.</em></h2><p>Run a frame-sampled screening and review moments that deserve attention.</p></div><div class="scanner"><div class="ring"></div><div class="face">◉</div><small>FRAME SCAN · READY</small></div></section>
+<section class="panel upload"><div class="section-head"><div><small>01 / INPUT SOURCE</small><h2>Upload video evidence</h2></div><span>MP4 · MOV · AVI · MKV · WEBM</span></div>
+<label class="drop" id="drop" for="videoFile"><input id="videoFile" type="file" accept=".mp4,.mov,.avi,.mkv,.webm,video/*"><b class="upload-icon">↑</b><strong>Drop your video here</strong><p>or <b class="cyan">browse files</b> from your computer</p><small>Short clips are recommended for faster analysis.</small></label>
+<div id="fileName" class="file-name"></div><div class="actions"><small>▣ Video is temporarily processed by the server.</small><button id="analyzeBtn" disabled>Run forensic analysis →</button></div>
+<div id="progressWrap" class="progress-wrap"><p>Analyzing sampled frames...</p><div class="progress"><i id="progressBar"></i></div></div></section>
+<section><div class="section-head"><div><small>02 / ANALYSIS OUTPUT</small><h2>Forensic overview</h2></div><span id="state">AWAITING VIDEO</span></div>
+<div class="metrics"><article class="metric score"><small>VISUAL ANOMALY SCORE</small><b id="riskScore">--</b><label id="riskLevel">NOT ANALYZED</label><p>Inspection priority, not probability of fakery.</p></article>
+<article class="metric"><small>VIDEO DURATION</small><b id="duration">--</b><p>seconds</p></article>
+<article class="metric"><small>SAMPLED FRAMES</small><b id="sampled">--</b><p>frames inspected</p></article>
+<article class="metric"><small>FACE DETECTION</small><b id="faceCoverage">--</b><p>sampled frames</p></article></div>
+<div class="columns"><article class="panel"><small>SIGNAL BREAKDOWN</small><h2>Indicator scores</h2><div id="indicators" class="list">Run an analysis to view scores.</div></article>
+<article class="panel"><small>MOMENT REVIEW</small><h2>Suspicious timeline</h2><div id="timeline" class="list">Detected events will appear here.</div></article></div>
+<div class="warning"><b>Important interpretation note</b><p id="limitations">This baseline checks coarse face-track, frame-change, brightness, face-scale and blur signals. It does not yet run trained face-swap, expression, eye, lip or audio-video synchronisation models. Alerts are review cues, not proof.</p></div></section>
+<footer>DEEPGUARD AI VIDEO FORENSICS <span>RESPONSIBLE MEDIA VERIFICATION</span></footer></main></div>
+<script src="/static/video-deepfake.js"></script></body></html>
